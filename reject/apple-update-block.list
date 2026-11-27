@@ -1,0 +1,9 @@
+# 用途：拦截 Apple 系统更新检查与下载，阻止 macOS / iOS 自动推送和下载系统更新
+# 策略：force-policy=reject
+# 位置：filter_remote 中排在 MagicRule 的 Apple 规则之前
+# 说明：原 nuchthemeron/wloc 的 apple-pki-block.list，迁移后改为按用途命名
+HOST-SUFFIX,gdmf.apple.com
+HOST-SUFFIX,gdmf-ados.apple.com
+HOST-SUFFIX,mesu.apple.com
+HOST-SUFFIX,updates.cdn-apple.com
+HOST-SUFFIX,updates-http.cdn-apple.com

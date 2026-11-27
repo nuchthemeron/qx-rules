@@ -1,0 +1,15 @@
+# 用途：Apple Intelligence 与 Siri 的 AI 相关请求，固定走美国节点（这些功能按出口地区开放）
+# 策略：force-policy=<美国节点策略>（目前用 us-oracle-a）
+# 位置：filter_remote 中排在 MagicRule 的 Apple 规则之前
+# 2026-11 从本地 filter_local 迁入
+
+# Siri 语音听写与核心指令后端
+HOST,guzzoni.apple.com
+# Siri 联网知识检索、Spotlight 智能建议
+HOST-SUFFIX,smoot.apple.com
+# Apple 中继入口：iCloud 私密中继，以及 Private Cloud Compute（PCC 私密云计算）经第三方中继的加密通道
+HOST-SUFFIX,apple-relay.apple.com
+HOST-SUFFIX,apple-relay.cloudflare.com
+HOST-SUFFIX,apple-relay.fastly-edge.com
+HOST-SUFFIX,apple-relay.mask.apple-dns.net
+HOST-SUFFIX,cp4.cloudflare.com
