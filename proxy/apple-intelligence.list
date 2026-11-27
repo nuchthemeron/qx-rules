@@ -4,12 +4,12 @@
 # 2026-11 从本地 filter_local 迁入
 
 # Siri 语音听写与核心指令后端
-HOST,guzzoni.apple.com
+HOST,guzzoni.apple.com,proxy
 # Siri 联网知识检索、Spotlight 智能建议
-HOST-SUFFIX,smoot.apple.com
+HOST-SUFFIX,smoot.apple.com,proxy
 # Apple 中继入口：iCloud 私密中继，以及 Private Cloud Compute（PCC 私密云计算）经第三方中继的加密通道
-HOST-SUFFIX,apple-relay.apple.com
-HOST-SUFFIX,apple-relay.cloudflare.com
-HOST-SUFFIX,apple-relay.fastly-edge.com
-HOST-SUFFIX,apple-relay.mask.apple-dns.net
-HOST-SUFFIX,cp4.cloudflare.com
+HOST-SUFFIX,apple-relay.apple.com,proxy
+HOST-SUFFIX,apple-relay.cloudflare.com,proxy
+HOST-SUFFIX,apple-relay.fastly-edge.com,proxy
+HOST-SUFFIX,apple-relay.mask.apple-dns.net,proxy
+HOST-SUFFIX,cp4.cloudflare.com,proxy
