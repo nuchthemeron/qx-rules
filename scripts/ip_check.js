@@ -3,10 +3,8 @@
 // 注意：ipwho.is 要用 http，实测 https 在 QX 里拿不到结果（2026-11）
 // 兼容 ipwho.is / ip-api / ipinfo 的返回格式
 
-function main() {
 if ($response.statusCode != 200 || !$response.body) {
   $done(null);
-  return;
 }
 
 var obj;
@@ -14,12 +12,10 @@ try {
   obj = JSON.parse($response.body);
 } catch (e) {
   $done(null);
-  return;
 }
 
 if (!obj || obj.success === false || obj.status === "fail" || obj.bogon === true) {
   $done(null);
-  return;
 }
 
 // ==========================================
@@ -229,6 +225,3 @@ $done({
   ip: ip,
   description: descLines.join("\n")
 });
-}
-
-main();
