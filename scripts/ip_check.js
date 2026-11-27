@@ -1,5 +1,6 @@
 // 节点 IP 信息展示（QX geo_location_checker 脚本）
-// 用法：geo_location_checker = https://ipwho.is, <本脚本地址>
+// 用法：geo_location_checker = http://ipwho.is, <本脚本地址>
+// 注意：ipwho.is 要用 http，实测 https 在 QX 里拿不到结果（2026-11）
 // 兼容 ipwho.is / ip-api / ipinfo 的返回格式
 
 function main() {
