@@ -7,3 +7,7 @@ HOST-SUFFIX,gdmf-ados.apple.com,reject
 HOST-SUFFIX,mesu.apple.com,reject
 HOST-SUFFIX,updates.cdn-apple.com,reject
 HOST-SUFFIX,updates-http.cdn-apple.com,reject
+# 同时写 HOST：MagicRule 的 Apple 规则里这几个是 HOST 类型，开启「分流匹配优化」后 HOST 优先于 HOST-SUFFIX
+HOST,mesu.apple.com,reject
+HOST,updates.cdn-apple.com,reject
+HOST,updates-http.cdn-apple.com,reject
