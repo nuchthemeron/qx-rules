@@ -1,15 +1,16 @@
 # qx-rules
 
-Quantumult X 自用分流规则。只放域名规则，按策略分文件夹，一个文件对应一个策略（QX 的 force-policy 按整个文件生效）。
+Quantumult X 自用分流规则与脚本。只放域名规则，按策略分文件夹，一个文件对应一个策略（QX 的 force-policy 按整个文件生效）。
 
 ## 规则一览
 
 | 文件 | 策略 (force-policy) | 放在哪条上游规则之前 | 用途 |
 |---|---|---|---|
 | reject/bilibili.list | reject | BiliBili | 拦截 PCDN，让 B 站走自家 CDN 播放更快；顺带拦截统计回传 |
-| reject/apple-update-block.list | reject | Apple（配置里只对 Mac 生效） | 拦截 Apple 系统更新 |
+| reject/macos-update-block.list | reject | Apple（配置里只对 Mac 生效） | 拦截 macOS 系统更新与热更新 |
 | proxy/apple-intelligence.list | 美国节点 | Apple | Apple Intelligence 与 Siri AI 走美国出口 |
 | direct/cn-fix.list | direct | TikTok | 纠正上游分错的国内域名 |
+| fallback/fallback.list | 不设（每行自带：direct / Final） | 放在 filter_remote 最后一条 | 尾部兜底：.cn 直连、未命中域名交 Final 远端解析防 DNS 泄漏、纯 IP 按归属地分流 |
 
 ## 约定
 
@@ -26,7 +27,20 @@ Quantumult X 自用分流规则。只放域名规则，按策略分文件夹，�
 
 ```
 https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/reject/bilibili.list, tag=B站PCDN拦截, force-policy=reject, update-interval=604800, enabled=true
-https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/reject/apple-update-block.list, tag=apple-update-block, force-policy=reject, update-interval=604800, enabled=true
+https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/reject/macos-update-block.list, tag=macos-update-block, force-policy=reject, update-interval=604800, enabled=true
 https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/direct/cn-fix.list, tag=cn-fix, force-policy=direct, update-interval=604800, enabled=true
 https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/proxy/apple-intelligence.list, tag=Apple Intelligence, force-policy=<美国节点策略>, update-interval=604800, enabled=true
+https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/fallback/fallback.list, tag=尾部兜底分流, update-interval=604800, enabled=true
+```
+
+## 脚本
+
+| 文件 | 用途 |
+|---|---|
+| scripts/ip_check.js | 节点 IP 信息展示：国旗、城市、运营商、ASN |
+
+在 [general] 中引用：
+
+```
+geo_location_checker = http://ipwho.is, https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/scripts/ip_check.js
 ```
