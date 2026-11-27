@@ -1,0 +1,28 @@
+# 用途：成人站点及其图片、视频 CDN，统一走同一个出口
+# 策略：force-policy=Nsfw（行尾写 Nsfw 只是占位，实际去向以配置里的 force-policy 为准）
+# 位置：filter_remote 中排在 MagicRule 的 TikTok 之前（ibytedtos 那条会被 TikTok 规则抢走），自然也在 China、Global 之前
+# 2026-11 从本地 filter_local 迁入，合并精简
+
+# 站点
+HOST-SUFFIX,pornhub.com,Nsfw
+HOST-SUFFIX,phncdn.com,Nsfw
+HOST-SUFFIX,javlibrary.com,Nsfw
+HOST-SUFFIX,fc2.com,Nsfw
+HOST-SUFFIX,fc2ppvdb.com,Nsfw
+HOST-SUFFIX,supjav.com,Nsfw
+HOST-SUFFIX,supremejav.com,Nsfw
+HOST-SUFFIX,cityheaven.net,Nsfw
+HOST-SUFFIX,mgstage.com,Nsfw
+HOST-SUFFIX,clickme.net,Nsfw
+HOST-SUFFIX,sleazyfork.org,Nsfw
+# missav 经常换后缀（.ws / .ai / .live …），用关键词一次覆盖
+HOST-KEYWORD,missav,Nsfw
+
+# 图片与视频 CDN
+# imgur：javlibrary 的封面图
+HOST-SUFFIX,imgur.com,Nsfw
+# surrit：missav 的视频流
+HOST-SUFFIX,surrit.com,Nsfw
+# 只写这一个字节跳动 CDN 主机，不要放宽成 ibytedtos.com，否则会把 TikTok 等其他字节流量也带走
+HOST,sf16-scmcdn-sg.ibytedtos.com,Nsfw
+HOST-KEYWORD,ad-site-sign,Nsfw
