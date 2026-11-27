@@ -1,0 +1,5 @@
+# 用途：纠正上游规则分错的国内域名，强制直连
+# 策略：force-policy=direct
+# 位置：filter_remote 中排在 MagicRule 的 TikTok 规则之前
+# snssdk.com：抖音、今日头条的国内 API 主域名。MagicRule 的 TikTok 规则包含它，会被分到 TikTok 代理（2026-11）
+HOST-SUFFIX,snssdk.com

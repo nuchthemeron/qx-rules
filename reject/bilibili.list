@@ -1,0 +1,92 @@
+# 用途：让 B 站视频走 B 站自己的 CDN，播放更快更稳。
+#   B 站默认会混用 PCDN（其他用户设备分发的 P2P 节点，以及派欧云、臻选云等第三方），速度不稳定；
+#   把这些 PCDN 域名全部拦截后，客户端会自动回退到 B 站自建/付费 CDN。顺带拦截 B 站的统计回传。
+# 策略：force-policy=reject
+# 位置：filter_remote 中排在 MagicRule 的 BiliBili 规则之前
+# 2026-11 从本地 filter_local 迁入
+# B 站 PCDN、猫耳 FM
+HOST-SUFFIX,solseedr.cn
+HOST-SUFFIX,solseed.cn
+# B 站 PCDN 核心域名
+HOST-SUFFIX,mcdn.bilivideo.cn
+HOST-SUFFIX,mcdn.bilivideo.com
+HOST-SUFFIX,ppio.bilivideo.com
+HOST-SUFFIX,kodo.bilivideo.com
+# B 站 PCDN 随机马甲域名
+HOST-SUFFIX,edge.mountaintoys.cn
+HOST-SUFFIX,abcdefgaijkl.com
+HOST-SUFFIX,wiebaijitamo.com
+HOST-SUFFIX,abcdegghijkl.com
+HOST-SUFFIX,opqrsduvwxyz.com
+HOST-SUFFIX,zyxwvutsrqpo.com
+HOST-SUFFIX,clipspacexyy.com
+HOST-SUFFIX,netvisorhub.com
+HOST-SUFFIX,lmnopqrstuvw.com
+HOST-SUFFIX,quantazoomz.com
+HOST-SUFFIX,stormfluxixx.com
+HOST-SUFFIX,datapixelzzx.com
+HOST-SUFFIX,ijklmnopqrst.com
+HOST-SUFFIX,flexcloudyz.com
+HOST-SUFFIX,dooquuequezi.com
+HOST-SUFFIX,taishoopecei.com
+HOST-SUFFIX,qrstuvwxyzab.com
+HOST-SUFFIX,zeicaefiegoh.com
+HOST-SUFFIX,zonerushappz.com
+HOST-SUFFIX,techvortexz1.com
+HOST-SUFFIX,alphawebzzz.com
+HOST-SUFFIX,gliderboxxyy.com
+HOST-SUFFIX,ahdohpiechei.com
+HOST-SUFFIX,xionguamaqui.com
+HOST-SUFFIX,gaetausohyei.com
+HOST-SUFFIX,roongeimahwo.com
+HOST-SUFFIX,kaiwaijaicai.com
+HOST-SUFFIX,ourdvsss.com
+# B 站 PCDN（臻选云）
+HOST-SUFFIX,zhenxyun.cn
+HOST-SUFFIX,zhenxcloud.cn
+HOST-SUFFIX,zhenidc.cn
+HOST-SUFFIX,zxycdn.cn
+HOST-SUFFIX,zhenxuanidc.cn
+HOST-SUFFIX,zhenxuancdn.cn
+HOST-SUFFIX,zhenxuancloud.com
+# 派欧云 PCDN
+HOST-SUFFIX,ppgslb.cn
+HOST-SUFFIX,eeeam.com
+HOST-SUFFIX,pocedsgslb.com
+HOST-SUFFIX,paigod.work
+HOST-SUFFIX,scwl.cn
+HOST-SUFFIX,paisine.com
+HOST-SUFFIX,pplabs.com
+HOST-SUFFIX,ppgslb.com
+HOST-SUFFIX,ppio.com
+HOST-SUFFIX,ppio.cn
+HOST-SUFFIX,ppos.com
+HOST-SUFFIX,paicosine.com
+HOST-SUFFIX,pai-net.work
+HOST-SUFFIX,dddfe.com
+HOST-SUFFIX,demoforge.site
+HOST-SUFFIX,ppiocloud.site
+HOST-SUFFIX,ppio.online
+HOST-SUFFIX,ppinfra.com
+HOST-SUFFIX,ppiocdn.com
+HOST-SUFFIX,ppiocdn.cn
+HOST-SUFFIX,nexusedgeio.com
+HOST-SUFFIX,pyrcms.com
+HOST-SUFFIX,pyedsgslb.com
+HOST-SUFFIX,ppio.work
+HOST-SUFFIX,thefirstchain.com
+HOST-SUFFIX,paigpu.com
+HOST-SUFFIX,gncrr.live
+HOST-SUFFIX,ppio.cloud
+HOST-SUFFIX,scsd.cn
+HOST-SUFFIX,xyxyzz.com
+HOST-SUFFIX,ppio.net.cn
+# 其他 PCDN 服务商（关键词）
+HOST-KEYWORD,smogfly
+HOST-KEYWORD,wuchuyun
+HOST-KEYWORD,wuchucloud
+
+# B 站统计回传与广告
+HOST,data.bilibili.com
+HOST,dataflow.biliapi.com
+HOST,cm.bilibili.com
