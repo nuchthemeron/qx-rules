@@ -1,5 +1,11 @@
+// 节点 IP 信息展示（QX geo_location_checker 脚本）
+// 用法：geo_location_checker = https://ipwho.is, <本脚本地址>
+// 兼容 ipwho.is / ip-api / ipinfo 的返回格式
+
+function main() {
 if ($response.statusCode != 200 || !$response.body) {
   $done(null);
+  return;
 }
 
 var obj;
@@ -7,10 +13,12 @@ try {
   obj = JSON.parse($response.body);
 } catch (e) {
   $done(null);
+  return;
 }
 
 if (!obj || obj.success === false || obj.status === "fail" || obj.bogon === true) {
   $done(null);
+  return;
 }
 
 // ==========================================
@@ -172,10 +180,13 @@ function cleanCompanyName(raw, cityStr, countryStr, ccStr) {
 var company = cleanCompanyName(rawProvider, city, countryName, cc);
 
 // ==========================================
-// 5. 优雅降级兜底
+// 5. 优雅降级兜底：接口没给 ASN 时按公司名推测（大厂常有多个 ASN，推测值不一定准，详情里会标注）
 // ==========================================
+var asnGuessed = false;
 if (!asn) {
-  if (/\bGOOGLE\b/i.test(company)) asn = "AS15169";
+  var rawAll = rawProvider + " " + company;
+  if (/\bGOOGLE\s*CLOUD\b/i.test(rawAll)) asn = "AS396982";
+  else if (/\bGOOGLE\b/i.test(company)) asn = "AS15169";
   else if (/\bORACLE\b/i.test(company)) asn = "AS31898";
   else if (/\bCLOUDFLARE\b/i.test(company)) asn = "AS13335";
   else if (/\b(AMAZON|AWS)\b/i.test(company)) asn = "AS16509";
@@ -184,6 +195,7 @@ if (!asn) {
   else if (/\b(VULTR|CHOOPA)\b/i.test(company)) asn = "AS20473";
   else if (/\b(LINODE|AKAMAI)\b/i.test(company)) asn = "AS63949";
   else if (/\bDMIT\b/i.test(company)) asn = "AS54574";
+  if (asn) asnGuessed = true;
 }
 
 // ==========================================
@@ -205,7 +217,7 @@ if (nodeTag) descLines.push("Node: " + nodeTag);
 descLines.push(
   "IP: " + ip,
   "Location: " + city + ", " + (countryName || cc),
-  "Network: " + subtitle,
+  "Network: " + subtitle + (asnGuessed ? " (ASN guessed by name)" : ""),
   "Raw Org: " + (rawProvider || "N/A"),
   "Timezone: " + tz
 );
@@ -216,3 +228,6 @@ $done({
   ip: ip,
   description: descLines.join("\n")
 });
+}
+
+main();
