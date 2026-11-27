@@ -44,5 +44,5 @@ https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/fallback/fallback.l
 在 [general] 中引用：
 
 ```
-geo_location_checker = http://ipwho.is, https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/scripts/ip_check.js
+geo_location_checker = http://ipwho.is, https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/scripts/ip_check.js?v=3
 ```

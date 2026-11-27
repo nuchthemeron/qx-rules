@@ -3,25 +3,24 @@
 // 注意：ipwho.is 要用 http，实测 https 在 QX 里拿不到结果（2026-11）
 // 兼容 ipwho.is / ip-api / ipinfo 的返回格式
 
-if ($response.statusCode != 200 || !$response.body) {
-  $done(null);
-}
-
-var obj;
-try {
-  obj = JSON.parse($response.body);
-} catch (e) {
-  $done(null);
+// 出错时只调用一次 $done(null) 并跳过后面的处理（用 if/else，不用函数包装）
+var obj = null;
+if ($response.statusCode == 200 && $response.body) {
+  try {
+    obj = JSON.parse($response.body);
+  } catch (e) {
+    obj = null;
+  }
 }
 
 if (!obj || obj.success === false || obj.status === "fail" || obj.bogon === true) {
   $done(null);
-}
+} else {
 
 // ==========================================
 // 1. 国旗 Emoji (ISO 3166-1)
 // ==========================================
-function getFlag(cc) {
+var getFlag = function (cc) {
   if (!cc || typeof cc !== "string") return "🌐";
   var code = cc.trim().toUpperCase();
   if (code === "TW") code = "CN";
@@ -30,7 +29,7 @@ function getFlag(cc) {
   return code.replace(/./g, function (c) {
     return String.fromCodePoint(c.charCodeAt(0) + 127397);
   });
-}
+};
 
 var cc =
   obj.country_code ||
@@ -83,14 +82,14 @@ if (asnObj && asnObj.asn) {
 // ==========================================
 // 4. 公司名提取与 Apple 风格排版 (Title Case)
 // ==========================================
-function isInvalidProvider(str) {
+var isInvalidProvider = function (str) {
   if (!str || typeof str !== "string") return true;
   var s = str.replace(/^AS\d+\s*[-–—:]?\s*/i, "").trim();
   if (!s) return true;
   return /^(private\s*customer|unknown|unassigned|whois|privacy|redacted|none|n\/a|-+)$/i.test(
     s
   );
-}
+};
 
 var candidates = [
   asnObj ? asnObj.name : "",
@@ -114,7 +113,7 @@ for (var i = 0; i < candidates.length; i++) {
 }
 
 // 大小写美化：长单词转首字母大写 (Sakura, Oracle)，短缩写保留全大写 (AWS, DMIT, IIJ)
-function toAppleStyleCase(str) {
+var toAppleStyleCase = function (str) {
   return str.replace(/\b([A-Za-z0-9]+)\b/g, function (word) {
     if (/^(AWS|GCP|OCI|IBM|NTT|KDDI|IIJ|BBIX|DMIT|BGP|CDN|VPS|HKT|HKBN|PCCW|CMI|CTG|CN2|OVH|GSL|EGI)$/i.test(word)) {
       return word.toUpperCase();
@@ -126,9 +125,9 @@ function toAppleStyleCase(str) {
     }
     return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
   });
-}
+};
 
-function cleanCompanyName(raw, cityStr, countryStr, ccStr) {
+var cleanCompanyName = function (raw, cityStr, countryStr, ccStr) {
   if (!raw) return "Network";
   var s = raw.trim();
 
@@ -172,7 +171,7 @@ function cleanCompanyName(raw, cityStr, countryStr, ccStr) {
   }
 
   return toAppleStyleCase(cleaned);
-}
+};
 
 var company = cleanCompanyName(rawProvider, city, countryName, cc);
 
@@ -225,3 +224,5 @@ $done({
   ip: ip,
   description: descLines.join("\n")
 });
+
+}
