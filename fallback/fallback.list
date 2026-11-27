@@ -1,0 +1,8 @@
+# 用途：尾部兜底。放在 filter_remote 最后一条（Global 之后），不设 force-policy，保留每行自己的策略
+#   1. 冷门 .cn 域名直连
+#   2. 其余所有未命中的域名交给 Final，由远端节点解析，本机不发 DNS 查询（防 DNS 泄漏）
+#   3. 纯 IP 请求按归属地判断，国内 IP 直连
+# 需要配置里存在名为 Final 的策略组；局域网 ip-cidr 与 final 留在本地 filter_local
+HOST-SUFFIX,cn,direct
+HOST-KEYWORD,.,Final
+GEOIP,cn,direct
