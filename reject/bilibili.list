@@ -4,10 +4,15 @@
 # 策略：force-policy=reject
 # 位置：filter_remote 中排在 MagicRule 的 BiliBili 规则之前
 # 2026-11 从本地 filter_local 迁入
+# 注意：部分视频 B 站只下发 PCDN 地址，拦截后会黑屏放不出来，需要时在 QX 里临时关闭本规则（2026-12）
 # B 站 PCDN、猫耳 FM
 HOST-SUFFIX,solseedr.cn,reject
 HOST-SUFFIX,solseed.cn,reject
-# B 站自家 PCDN 域名（mcdn / kodo / ppio.bilivideo.com）已于 2026-12 全部放行：部分视频 B 站只下发这些地址，拦截后无处回退，直连时黑屏无法播放
+# B 站 PCDN 核心域名
+HOST-SUFFIX,mcdn.bilivideo.cn,reject
+HOST-SUFFIX,mcdn.bilivideo.com,reject
+HOST-SUFFIX,ppio.bilivideo.com,reject
+HOST-SUFFIX,kodo.bilivideo.com,reject
 # B 站 PCDN 随机马甲域名
 HOST-SUFFIX,edge.mountaintoys.cn,reject
 HOST-SUFFIX,abcdefgaijkl.com,reject
@@ -77,7 +82,10 @@ HOST-SUFFIX,ppio.cloud,reject
 HOST-SUFFIX,scsd.cn,reject
 HOST-SUFFIX,xyxyzz.com,reject
 HOST-SUFFIX,ppio.net.cn,reject
-# 2026-12 同时去掉关键词 smogfly / wuchuyun / wuchucloud（同一原因，关键词范围太宽）
+# 其他 PCDN 服务商（关键词）
+HOST-KEYWORD,smogfly,reject
+HOST-KEYWORD,wuchuyun,reject
+HOST-KEYWORD,wuchucloud,reject
 
 # B 站统计回传与广告
 HOST,data.bilibili.com,reject
