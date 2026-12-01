@@ -8,8 +8,7 @@
 HOST-SUFFIX,solseedr.cn,reject
 HOST-SUFFIX,solseed.cn,reject
 # B 站 PCDN 核心域名
-HOST-SUFFIX,mcdn.bilivideo.cn,reject
-HOST-SUFFIX,mcdn.bilivideo.com,reject
+# 2026-12 去掉 mcdn.bilivideo.cn / mcdn.bilivideo.com：部分视频 B 站只下发 mcdn 地址，拦截后无处回退，直连时黑屏无法播放。先测试只放行这两个，若仍有问题再放行下面的 ppio/kodo 和末尾的关键词
 HOST-SUFFIX,ppio.bilivideo.com,reject
 HOST-SUFFIX,kodo.bilivideo.com,reject
 # B 站 PCDN 随机马甲域名
