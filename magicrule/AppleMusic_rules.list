@@ -1,10 +1,11 @@
 # NAME: AppleMusic
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:26:04
-# HOST: 7
+# UPDATED: 2026-12-23 22:56:09
+# HOST: 8
 # HOST-SUFFIX: 11
 
+HOST,amp-api-edge.media.apple.com,AppleMusic
 HOST,amp-api-edge.music.apple.com,AppleMusic
 HOST,amp-api.music.apple.com,AppleMusic
 HOST,js-cdn.music.apple.com,AppleMusic

@@ -1,9 +1,9 @@
 # NAME: ByteDance
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:24:55
+# UPDATED: 2026-12-24 07:03:05
 # HOST: 29
-# HOST-SUFFIX: 1037
+# HOST-SUFFIX: 1039
 # IP-CIDR: 1
 
 HOST,ads3-normal-hl.zijieapi.com,ByteDance
@@ -74,6 +74,7 @@ HOST-SUFFIX,awemeughun.com,ByteDance
 HOST-SUFFIX,awemeuglang.com,ByteDance
 HOST-SUFFIX,awemeugsoul.com,ByteDance
 HOST-SUFFIX,awemeugwave.com,ByteDance
+HOST-SUFFIX,b-gold-cdn.xitu.io,ByteDance
 HOST-SUFFIX,baike.com,ByteDance
 HOST-SUFFIX,baikevod.com,ByteDance
 HOST-SUFFIX,baseopendev.com,ByteDance
@@ -621,6 +622,7 @@ HOST-SUFFIX,mcprev.cn,ByteDance
 HOST-SUFFIX,mcs.snssdk.com,ByteDance
 HOST-SUFFIX,mediaainet.com,ByteDance
 HOST-SUFFIX,meegobeta.com,ByteDance
+HOST-SUFFIX,mirror-gold-cdn.xitu.io,ByteDance
 HOST-SUFFIX,mobilelegends.com,ByteDance
 HOST-SUFFIX,modernjs.cn,ByteDance
 HOST-SUFFIX,moonton.com,ByteDance

@@ -1,8 +1,8 @@
 # NAME: Apple
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-02 06:16:35
-# HOST: 280
+# UPDATED: 2026-12-19 16:29:30
+# HOST: 281
 # HOST-SUFFIX: 1644
 # HOST-WILDCARD: 15
 # HOST-KEYWORD: 5
@@ -20,6 +20,7 @@ HOST,adcdownload.apple.com.akadns.net,Apple
 HOST,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,Apple
 HOST,amp-api-edge-lb.itunes-apple.com.akadns.net,Apple
 HOST,amp-api-edge.apps.apple.com,Apple
+HOST,amp-api-edge.media.apple.com,Apple
 HOST,amp-api-edge.music.apple.com,Apple
 HOST,amp-api-search-edge.apps.apple.com,Apple
 HOST,amp-api-updates.apps.apple.com,Apple

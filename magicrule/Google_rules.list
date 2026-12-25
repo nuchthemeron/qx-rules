@@ -1,10 +1,10 @@
 # NAME: Google
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-17 12:56:53
+# UPDATED: 2026-12-25 00:40:48
 # HOST: 247
-# HOST-SUFFIX: 902
-# HOST-KEYWORD: 6
+# HOST-SUFFIX: 984
+# HOST-KEYWORD: 7
 # IP-CIDR: 2
 
 HOST,2mdn-cn.net,Google
@@ -261,32 +261,43 @@ HOST-SUFFIX,265.com,Google
 HOST-SUFFIX,2mdn-cn.net,Google
 HOST-SUFFIX,2mdn.net,Google
 HOST-SUFFIX,466453.com,Google
+HOST-SUFFIX,a.admob.com,Google
 HOST-SUFFIX,abc.xyz,Google
 HOST-SUFFIX,actifio.com,Google
+HOST-SUFFIX,ad.doubleclick.net,Google
 HOST-SUFFIX,adgoogle.net,Google
 HOST-SUFFIX,admeld.com,Google
 HOST-SUFFIX,admob-cn.com,Google
 HOST-SUFFIX,admob.com,Google
+HOST-SUFFIX,ads.gmodules.com,Google
+HOST-SUFFIX,ads.google.cn,Google
+HOST-SUFFIX,ads.google.com,Google
+HOST-SUFFIX,adscaspion.appspot.com,Google
 HOST-SUFFIX,adsense.com,Google
+HOST-SUFFIX,adsense.google.cn,Google
 HOST-SUFFIX,adsensecustomsearchads.com,Google
 HOST-SUFFIX,adsenseformobileapps.com,Google
+HOST-SUFFIX,adservice.google.cn,Google
 HOST-SUFFIX,adservice.google.com,Google
+HOST-SUFFIX,adservice.google.com.hk,Google
 HOST-SUFFIX,adtrafficquality.google,Google
+HOST-SUFFIX,advancedtracker.appspot.com,Google
 HOST-SUFFIX,advertisercommunity.com,Google
 HOST-SUFFIX,advertiserscommunity.com,Google
 HOST-SUFFIX,adwords-community.com,Google
 HOST-SUFFIX,adwords.com,Google
 HOST-SUFFIX,adwordsexpress.com,Google
+HOST-SUFFIX,afd.l.google.com,Google
+HOST-SUFFIX,afs.googlesyndication.com,Google
 HOST-SUFFIX,ai.studio,Google
 HOST-SUFFIX,aicode.googleapis.com,Google
 HOST-SUFFIX,aida.googleapis.com,Google
 HOST-SUFFIX,aisandbox-pa.googleapis.com,Google
 HOST-SUFFIX,aistudio.google.com,Google
-HOST-SUFFIX,amp.dev,Google
-HOST-SUFFIX,ampproject.com,Google
-HOST-SUFFIX,ampproject.net,Google
-HOST-SUFFIX,ampproject.org,Google
+HOST-SUFFIX,amp-error-reporting.appspot.com,Google
 HOST-SUFFIX,analytics-alv.google.com,Google
+HOST-SUFFIX,analytics.admob.com,Google
+HOST-SUFFIX,analytics.google.com,Google
 HOST-SUFFIX,android.com,Google
 HOST-SUFFIX,androidify.com,Google
 HOST-SUFFIX,androidtv.com,Google
@@ -294,6 +305,7 @@ HOST-SUFFIX,angulardart.org,Google
 HOST-SUFFIX,antigravity-unleash.goog,Google
 HOST-SUFFIX,antigravity.google,Google
 HOST-SUFFIX,antigravity.google.com,Google
+HOST-SUFFIX,api.admob.com,Google
 HOST-SUFFIX,api.ai,Google
 HOST-SUFFIX,apigee.com,Google
 HOST-SUFFIX,app-ads-services.com,Google
@@ -310,8 +322,12 @@ HOST-SUFFIX,appspot.com,Google
 HOST-SUFFIX,apture.com,Google
 HOST-SUFFIX,area120.com,Google
 HOST-SUFFIX,asp-cc.com,Google
+HOST-SUFFIX,attributiontrackingga.googlecode.com,Google
 HOST-SUFFIX,autodraw.com,Google
 HOST-SUFFIX,avail.googleflights.net,Google
+HOST-SUFFIX,axislogger.appspot.com,Google
+HOST-SUFFIX,azabu-u.ac.jp,Google
+HOST-SUFFIX,badad.googleplex.com,Google
 HOST-SUFFIX,bandpage.com,Google
 HOST-SUFFIX,bard.google.com,Google
 HOST-SUFFIX,baselinestudy.com,Google
@@ -323,11 +339,14 @@ HOST-SUFFIX,beacons.gvt2.com,Google
 HOST-SUFFIX,beacons2.gvt2.com,Google
 HOST-SUFFIX,beacons3.gvt2.com,Google
 HOST-SUFFIX,beatthatquote.com,Google
+HOST-SUFFIX,bitdash-reporting.appspot.com,Google
+HOST-SUFFIX,blaaaa12.googlecode.com,Google
 HOST-SUFFIX,blink.org,Google
 HOST-SUFFIX,blog.google,Google
 HOST-SUFFIX,blogblog.com,Google
 HOST-SUFFIX,blogger.com,Google
 HOST-SUFFIX,blogger.googleusercontent.com,Google
+HOST-SUFFIX,bloggergreetbox.googlecode.com,Google
 HOST-SUFFIX,blogspot.ae,Google
 HOST-SUFFIX,blogspot.al,Google
 HOST-SUFFIX,blogspot.am,Google
@@ -418,6 +437,7 @@ HOST-SUFFIX,cache.pack.google.com,Google
 HOST-SUFFIX,calicolabs.com,Google
 HOST-SUFFIX,campuslondon.com,Google
 HOST-SUFFIX,capitalg.com,Google
+HOST-SUFFIX,caspionlog.appspot.com,Google
 HOST-SUFFIX,certificate-transparency.dev,Google
 HOST-SUFFIX,certificate-transparency.org,Google
 HOST-SUFFIX,charlestonroadregistry.com,Google
@@ -438,6 +458,7 @@ HOST-SUFFIX,clickserve.dartsearch.net,Google
 HOST-SUFFIX,clickserver.googleads.com,Google
 HOST-SUFFIX,clientservices.googleapis.com,Google
 HOST-SUFFIX,cloudburstresearch.com,Google
+HOST-SUFFIX,clouderrorreporting.googleapis.com,Google
 HOST-SUFFIX,cloudfunctions.net,Google
 HOST-SUFFIX,cloudproxy.app,Google
 HOST-SUFFIX,cloudrobotics.com,Google
@@ -451,6 +472,7 @@ HOST-SUFFIX,cookiechoices.org,Google
 HOST-SUFFIX,coova.com,Google
 HOST-SUFFIX,coova.net,Google
 HOST-SUFFIX,coova.org,Google
+HOST-SUFFIX,couchcoaster.jp,Google
 HOST-SUFFIX,crashlytics.com,Google
 HOST-SUFFIX,crashlyticsreports-pa.googleapis.com,Google
 HOST-SUFFIX,crbug.com,Google
@@ -461,6 +483,7 @@ HOST-SUFFIX,crr.com,Google
 HOST-SUFFIX,crrev.com,Google
 HOST-SUFFIX,cs4hs.com,Google
 HOST-SUFFIX,csi.gstatic.com,Google
+HOST-SUFFIX,csp-collector.appspot.com,Google
 HOST-SUFFIX,dart.dev,Google
 HOST-SUFFIX,dartlang.org,Google
 HOST-SUFFIX,dartpad.dev,Google
@@ -473,6 +496,7 @@ HOST-SUFFIX,debugproject.com,Google
 HOST-SUFFIX,deepmind.com,Google
 HOST-SUFFIX,deepmind.google,Google
 HOST-SUFFIX,deja.com,Google
+HOST-SUFFIX,delivery.dmkt-sp.jp,Google
 HOST-SUFFIX,deps.dev,Google
 HOST-SUFFIX,deps.info,Google
 HOST-SUFFIX,devsitetest.how,Google
@@ -485,13 +509,24 @@ HOST-SUFFIX,dl.google.com,Google
 HOST-SUFFIX,dl.l.google.com,Google
 HOST-SUFFIX,docs.new,Google
 HOST-SUFFIX,doubleclick-cn.net,Google
+HOST-SUFFIX,doubleclick-net.com,Google
 HOST-SUFFIX,doubleclick.cn,Google
 HOST-SUFFIX,doubleclick.com,Google
 HOST-SUFFIX,doubleclick.ne.jp,Google
 HOST-SUFFIX,doubleclick.net,Google
+HOST-SUFFIX,doubleclick1.xyz,Google
+HOST-SUFFIX,doubleclick2.xyz,Google
+HOST-SUFFIX,doubleclick3.xyz,Google
+HOST-SUFFIX,doubleclick4.xyz,Google
+HOST-SUFFIX,doubleclick5.xyz,Google
+HOST-SUFFIX,doubleclick6.xyz,Google
+HOST-SUFFIX,doubleclickbygoogle.com,Google
+HOST-SUFFIX,doubleclicks.me,Google
 HOST-SUFFIX,download.mlcc.google.com,Google
 HOST-SUFFIX,download.tensorflow.google.com,Google
+HOST-SUFFIX,e.admob.com,Google
 HOST-SUFFIX,episodic.com,Google
+HOST-SUFFIX,event-reporting-dot-webylytics.appspot.com,Google
 HOST-SUFFIX,fastlane.ci,Google
 HOST-SUFFIX,fastlane.tools,Google
 HOST-SUFFIX,fcmatch.google.com,Google
@@ -505,6 +540,8 @@ HOST-SUFFIX,firebase.google.com,Google
 HOST-SUFFIX,firebase.io,Google
 HOST-SUFFIX,firebaseapp.com,Google
 HOST-SUFFIX,firebaseio.com,Google
+HOST-SUFFIX,firebaselogging-pa.googleapis.com,Google
+HOST-SUFFIX,firebaselogging.googleapis.com,Google
 HOST-SUFFIX,fitbit.com,Google
 HOST-SUFFIX,flow.google,Google
 HOST-SUFFIX,flow.google.com,Google
@@ -514,6 +551,8 @@ HOST-SUFFIX,fontfiles.googleapis.com,Google
 HOST-SUFFIX,fonts.googleapis.com,Google
 HOST-SUFFIX,fonts.gstatic.com,Google
 HOST-SUFFIX,foofle.com,Google
+HOST-SUFFIX,footprints-pa.googleapis.com,Google
+HOST-SUFFIX,fourmtagservices.appspot.com,Google
 HOST-SUFFIX,froogle.com,Google
 HOST-SUFFIX,fuchsia.dev,Google
 HOST-SUFFIX,g-tun.com,Google
@@ -526,6 +565,7 @@ HOST-SUFFIX,g0.gstatic.com,Google
 HOST-SUFFIX,g1.gstatic.com,Google
 HOST-SUFFIX,g2.gstatic.com,Google
 HOST-SUFFIX,g3.gstatic.com,Google
+HOST-SUFFIX,ga-beacon.appspot.com,Google
 HOST-SUFFIX,gateway.dev,Google
 HOST-SUFFIX,gcp.gvt2.com,Google
 HOST-SUFFIX,gcr.io,Google
@@ -536,6 +576,7 @@ HOST-SUFFIX,gemini.gstatic.com,Google
 HOST-SUFFIX,gemma.ai,Google
 HOST-SUFFIX,generativeai.google,Google
 HOST-SUFFIX,generativelanguage.googleapis.com,Google
+HOST-SUFFIX,geotargetly-1a441.appspot.com,Google
 HOST-SUFFIX,gerritcodereview.com,Google
 HOST-SUFFIX,get.app,Google
 HOST-SUFFIX,get.dev,Google
@@ -549,6 +590,7 @@ HOST-SUFFIX,getoutline.org,Google
 HOST-SUFFIX,gfiber.com,Google
 HOST-SUFFIX,ggoogle.com,Google
 HOST-SUFFIX,gipscorp.com,Google
+HOST-SUFFIX,githubbadge.appspot.com,Google
 HOST-SUFFIX,gkecnapps.cn,Google
 HOST-SUFFIX,globaledu.org,Google
 HOST-SUFFIX,gmail.com,Google
@@ -778,6 +820,7 @@ HOST-SUFFIX,googleadservices-cn.com,Google
 HOST-SUFFIX,googleadservices.com,Google
 HOST-SUFFIX,googleadsserving.cn,Google
 HOST-SUFFIX,googleanalytics.com,Google
+HOST-SUFFIX,googleapi.club,Google
 HOST-SUFFIX,googleapis-cn.com,Google
 HOST-SUFFIX,googleapis.cn,Google
 HOST-SUFFIX,googleapis.com,Google
@@ -811,6 +854,7 @@ HOST-SUFFIX,googlephotos.com,Google
 HOST-SUFFIX,googleplay.com,Google
 HOST-SUFFIX,googleplus.com,Google
 HOST-SUFFIX,googlescholar.com,Google
+HOST-SUFFIX,googleseo.life,Google
 HOST-SUFFIX,googlesource.com,Google
 HOST-SUFFIX,googlestore.com,Google
 HOST-SUFFIX,googlesverige.com,Google
@@ -829,6 +873,8 @@ HOST-SUFFIX,googlezip.net,Google
 HOST-SUFFIX,googlr.com,Google
 HOST-SUFFIX,goolge.com,Google
 HOST-SUFFIX,gooogle.com,Google
+HOST-SUFFIX,gplusapi.appspot.com,Google
+HOST-SUFFIX,green-griffin-860.appspot.com,Google
 HOST-SUFFIX,gridaware.app,Google
 HOST-SUFFIX,gsrc.io,Google
 HOST-SUFFIX,gstatic-cn.com,Google
@@ -838,6 +884,7 @@ HOST-SUFFIX,gstaticadssl.l.google.com,Google
 HOST-SUFFIX,gstaticcnapps.cn,Google
 HOST-SUFFIX,gsuite.com,Google
 HOST-SUFFIX,gtm.oasisfeng.com,Google
+HOST-SUFFIX,gu-pix.appspot.com,Google
 HOST-SUFFIX,gv.com,Google
 HOST-SUFFIX,gvt0.com,Google
 HOST-SUFFIX,gvt1-cn.com,Google
@@ -853,6 +900,7 @@ HOST-SUFFIX,hdrplusdata.org,Google
 HOST-SUFFIX,hey.boo,Google
 HOST-SUFFIX,hey.gle,Google
 HOST-SUFFIX,hindiweb.com,Google
+HOST-SUFFIX,hnbutton.appspot.com,Google
 HOST-SUFFIX,howtogetmo.co.uk,Google
 HOST-SUFFIX,html5rocks.com,Google
 HOST-SUFFIX,hwgo.com,Google
@@ -860,11 +908,14 @@ HOST-SUFFIX,iam.soy,Google
 HOST-SUFFIX,iamremarkable.org,Google
 HOST-SUFFIX,idx.dev,Google
 HOST-SUFFIX,igoogle.com,Google
+HOST-SUFFIX,ima3vpaid.appspot.com,Google
 HOST-SUFFIX,imasdk.googleapis.com,Google
+HOST-SUFFIX,imgpop.googlecode.com,Google
 HOST-SUFFIX,impermium.com,Google
 HOST-SUFFIX,isomorphiclabs.com,Google
 HOST-SUFFIX,itasoftware.com,Google
 HOST-SUFFIX,j2objc.org,Google
+HOST-SUFFIX,javascriptcounter.appspot.com,Google
 HOST-SUFFIX,jibemobile.com,Google
 HOST-SUFFIX,jules.google,Google
 HOST-SUFFIX,jules.google.com,Google
@@ -881,21 +932,32 @@ HOST-SUFFIX,labs.google.com,Google
 HOST-SUFFIX,labstailwind.pa.googleapis.com,Google
 HOST-SUFFIX,lanternal.com,Google
 HOST-SUFFIX,like.com,Google
+HOST-SUFFIX,literally-analytics.appspot.com,Google
+HOST-SUFFIX,m-78.jp,Google
+HOST-SUFFIX,m.doubleclick.net,Google
 HOST-SUFFIX,madewithcode.com,Google
 HOST-SUFFIX,mail-ads.google.com,Google
 HOST-SUFFIX,makersuite.google.com,Google
 HOST-SUFFIX,marketingplatform.google.com,Google
 HOST-SUFFIX,material.io,Google
 HOST-SUFFIX,mdialog.com,Google
+HOST-SUFFIX,media.admob.com,Google
+HOST-SUFFIX,mediavisor.doubleclick.net,Google
 HOST-SUFFIX,meet.new,Google
+HOST-SUFFIX,metric.gstatic.com,Google
 HOST-SUFFIX,mfg-inspector.com,Google
+HOST-SUFFIX,mm.admob.com,Google
+HOST-SUFFIX,mmv.admob.com,Google
 HOST-SUFFIX,mobileads.google.com,Google
 HOST-SUFFIX,mobileview.page,Google
 HOST-SUFFIX,moodstocks.com,Google
+HOST-SUFFIX,myscoop-tracking.googlecode.com,Google
 HOST-SUFFIX,near.by,Google
 HOST-SUFFIX,nest.com,Google
 HOST-SUFFIX,neverware.com,Google
 HOST-SUFFIX,new.day,Google
+HOST-SUFFIX,nichibenren.or.jp,Google
+HOST-SUFFIX,nicorette.co.kr,Google
 HOST-SUFFIX,nomulus.foo,Google
 HOST-SUFFIX,notebook.google,Google
 HOST-SUFFIX,notebook.google.com,Google
@@ -917,10 +979,16 @@ HOST-SUFFIX,opensourceinsights.dev,Google
 HOST-SUFFIX,openthread.io,Google
 HOST-SUFFIX,openweave.io,Google
 HOST-SUFFIX,openxla.org,Google
+HOST-SUFFIX,optimizely.appspot.com,Google
 HOST-SUFFIX,orbitera.com,Google
+HOST-SUFFIX,p.admob.com,Google
 HOST-SUFFIX,page.link,Google
 HOST-SUFFIX,pagead-googlehosted.l.google.com,Google
+HOST-SUFFIX,pagead-tpc.l.google.com,Google
+HOST-SUFFIX,pagead.google.com,Google
 HOST-SUFFIX,pagead.l.google.com,Google
+HOST-SUFFIX,pagead2.googleadservices.com,Google
+HOST-SUFFIX,pagead2.googlesyndication.com,Google
 HOST-SUFFIX,pagespeedmobilizer.com,Google
 HOST-SUFFIX,pageview.mobi,Google
 HOST-SUFFIX,panoramio.com,Google
@@ -928,11 +996,13 @@ HOST-SUFFIX,partnerad.l.google.com,Google
 HOST-SUFFIX,partylikeits1986.org,Google
 HOST-SUFFIX,paxlicense.org,Google
 HOST-SUFFIX,performanceparameters.googleapis.com,Google
+HOST-SUFFIX,petitionermaster.appspot.com,Google
 HOST-SUFFIX,picasa.com,Google
 HOST-SUFFIX,picasaweb.com,Google
 HOST-SUFFIX,picasaweb.net,Google
 HOST-SUFFIX,picasaweb.org,Google
 HOST-SUFFIX,picnik.com,Google
+HOST-SUFFIX,ping-dot-acp-magento.appspot.com,Google
 HOST-SUFFIX,pittpatt.com,Google
 HOST-SUFFIX,pixate.com,Google
 HOST-SUFFIX,pkg.go.dev,Google
@@ -944,6 +1014,7 @@ HOST-SUFFIX,play-lh.googleusercontent.com,Google
 HOST-SUFFIX,play.google.com,Google
 HOST-SUFFIX,play.googleapis.com,Google
 HOST-SUFFIX,plus.codes,Google
+HOST-SUFFIX,plusone.google.com,Google
 HOST-SUFFIX,polymer-project.org,Google
 HOST-SUFFIX,polymerproject.org,Google
 HOST-SUFFIX,postini.com,Google
@@ -958,9 +1029,11 @@ HOST-SUFFIX,pub.dev,Google
 HOST-SUFFIX,publishproxy.com,Google
 HOST-SUFFIX,qiao-cn.com,Google
 HOST-SUFFIX,qpx.googleflights.net,Google
+HOST-SUFFIX,qubitanalytics.appspot.com,Google
 HOST-SUFFIX,questvisual.com,Google
 HOST-SUFFIX,quickoffice.com,Google
 HOST-SUFFIX,quiksee.com,Google
+HOST-SUFFIX,r.admob.com,Google
 HOST-SUFFIX,recaptcha-cn.net,Google
 HOST-SUFFIX,recaptcha.net,Google
 HOST-SUFFIX,redhotlabs.com,Google
@@ -975,12 +1048,15 @@ HOST-SUFFIX,redirector.offline-maps.gvt1.com,Google
 HOST-SUFFIX,redirector.snap.gvt1.com,Google
 HOST-SUFFIX,redirector.xn--ngstr-lra8j.com,Google
 HOST-SUFFIX,registry.google,Google
+HOST-SUFFIX,revealads.appspot.com,Google
 HOST-SUFFIX,revolv.com,Google
 HOST-SUFFIX,ridepenguin.com,Google
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,Google
 HOST-SUFFIX,run.app,Google
 HOST-SUFFIX,safebrowsing-cache.google.com,Google
 HOST-SUFFIX,safebrowsing.googleapis.com,Google
+HOST-SUFFIX,salefile.googlecode.com,Google
+HOST-SUFFIX,sales-pop-dot-autoketing-production-sdk.appspot.com,Google
 HOST-SUFFIX,savethedate.foo,Google
 HOST-SUFFIX,saynow.com,Google
 HOST-SUFFIX,schema.org,Google
@@ -1075,6 +1151,8 @@ HOST-SUFFIX,stadia.dev,Google
 HOST-SUFFIX,staging-controlbe.floonet.goog,Google
 HOST-SUFFIX,staging-databe.floonet.goog,Google
 HOST-SUFFIX,staging.databe.floonet.goog,Google
+HOST-SUFFIX,static.doubleclick.net,Google
+HOST-SUFFIX,stats.g.doubleclick.net,Google
 HOST-SUFFIX,stcroixmosquito.com,Google
 HOST-SUFFIX,stcroixmosquitoproject.com,Google
 HOST-SUFFIX,stitch.withgoogle.com,Google
@@ -1084,6 +1162,7 @@ HOST-SUFFIX,stxmosquito.com,Google
 HOST-SUFFIX,stxmosquitoproject.com,Google
 HOST-SUFFIX,stxmosquitoproject.net,Google
 HOST-SUFFIX,stxmosquitoproject.org,Google
+HOST-SUFFIX,suggestqueries.google.com,Google
 HOST-SUFFIX,synergyse.com,Google
 HOST-SUFFIX,tac.googleapis.com,Google
 HOST-SUFFIX,teachparentstech.org,Google
@@ -1098,6 +1177,7 @@ HOST-SUFFIX,thinkwithgoogle.com,Google
 HOST-SUFFIX,tiltbrush.com,Google
 HOST-SUFFIX,tools.google.com,Google
 HOST-SUFFIX,tools.l.google.com,Google
+HOST-SUFFIX,trakksocial.googlecode.com,Google
 HOST-SUFFIX,txcloud.net,Google
 HOST-SUFFIX,txvia.com,Google
 HOST-SUFFIX,unfiltered.news,Google
@@ -1115,6 +1195,8 @@ HOST-SUFFIX,verilylifesciences.com,Google
 HOST-SUFFIX,verilystudyhub.com,Google
 HOST-SUFFIX,verilystudywatch.com,Google
 HOST-SUFFIX,verilystudywatch.org,Google
+HOST-SUFFIX,video-stats.video.google.com,Google
+HOST-SUFFIX,vkcdnservice.appspot.com,Google
 HOST-SUFFIX,wallet.com,Google
 HOST-SUFFIX,waveprotocol.org,Google
 HOST-SUFFIX,waymo.com,Google
@@ -1160,6 +1242,7 @@ HOST-KEYWORD,appspot,Google
 HOST-KEYWORD,blogspot,Google
 HOST-KEYWORD,gmail,Google
 HOST-KEYWORD,google,Google
+HOST-KEYWORD,googleads,Google
 HOST-KEYWORD,googlesource,Google
 HOST-KEYWORD,recaptcha,Google
 IP-CIDR,173.194.0.0/16,Google
