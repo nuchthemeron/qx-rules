@@ -12,7 +12,7 @@ Quantumult X 自用分流规则与脚本。只放域名规则，按策略分文�
 | direct/cn-fix.list | direct | TikTok | 纠正上游分错的国内域名 |
 | proxy/nsfw.list | Nsfw | TikTok | 成人站点及其 CDN 统一走一个出口 |
 | proxy/github.list | GitHub | Cloudflare | GitHub 全站（网页、API、Raw、Pages、Copilot、ghcr）单独选出口 |
-| fallback/fallback.list | 不设（每行自带：direct / Final） | 放在 filter_remote 最后一条 | 尾部兜底：.cn 直连、未命中域名交 Final 远端解析防 DNS 泄漏、纯 IP 按归属地分流 |
+| fallback/fallback.list | 不设（每行自带：direct） | 放在 filter_remote 最后一条 | 尾部兜底：.cn 直连，其余未命中的域名和纯 IP 按归属地判断，国内直连，其他交给 final |
 
 ## 约定
 
