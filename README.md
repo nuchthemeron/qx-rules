@@ -9,7 +9,7 @@ Quantumult X 自用分流规则与脚本。只放域名规则，按策略分文�
 | reject/bilibili.list | reject | BiliBili | 拦截 PCDN，让 B 站走自家 CDN 播放更快；顺带拦截统计回传 |
 | reject/macos-update-block.list | reject | Apple（配置里只对 Mac 生效） | 拦截 macOS 系统更新与热更新 |
 | proxy/apple-intelligence.list | 美国节点 | Apple | Apple Intelligence 与 Siri AI 走美国出口 |
-| direct/cn-fix.list | direct | TikTok | 纠正上游分错的国内域名 |
+| direct/cn-fix.list | direct | Advertising | 纠正上游分错或误拦的国内域名 |
 | proxy/nsfw.list | Nsfw | TikTok | 成人站点及其 CDN 统一走一个出口 |
 | proxy/github.list | GitHub | Cloudflare | GitHub 全站（网页、API、Raw、Pages、Copilot、ghcr）单独选出口 |
 | fallback/fallback.list | 不设（每行自带：direct） | 放在 filter_remote 最后一条 | 尾部兜底：.cn 直连，其余未命中的域名和纯 IP 按归属地判断，国内直连，其他交给 final |

@@ -1,5 +1,7 @@
-# 用途：纠正上游规则分错的国内域名，强制直连
+# 用途：纠正上游规则分错或误拦的国内域名，强制直连
 # 策略：force-policy=direct
-# 位置：filter_remote 中排在 MagicRule 的 TikTok 规则之前
-# snssdk.com：抖音、今日头条的国内 API 主域名。MagicRule 的 TikTok 规则包含它，会被分到 TikTok 代理（2026-11）
+# 位置：filter_remote 中排在 MagicRule 的 Advertising 规则之前（自然也在 TikTok 之前）
+# snssdk.com：抖音、今日头条的国内 API 主域名。MagicRule 的 TikTok 规则包含它，会被分到 TikTok 代理（2026-11）；Advertising 规则拦了它的多个子域名，影响小程序登录（2026-12）
 HOST-SUFFIX,snssdk.com,direct
+# mssdk.bytedance.com：从名字推测是字节系 App 的安全校验接口，被 Advertising 规则拦截（2026-12）
+HOST-SUFFIX,mssdk.bytedance.com,direct
