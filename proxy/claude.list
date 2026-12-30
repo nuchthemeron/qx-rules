@@ -1,0 +1,69 @@
+# 用途：Claude 与 Anthropic 全套分流规则（核心域名、Claude Code CLI 遥测与特性开关、第三方风控/验证依赖、官方 ASN 与 IP 段），比上游列表覆盖更全且优先级更高
+# 策略：force-policy=<自选策略>（行尾写 proxy 只是占位，实际去向以配置里的 force-policy 为准）
+# 位置：filter_remote 中排在 MagicRule 的 Anthropic 规则之前（自然也在 Advertising 之前），由上游 Anthropic 列表作兜底补充
+# 2026-12 从本地 filter_local 迁入
+
+# 1. Claude 最高优先级核心精确域名（防远程去广告包截胡）
+HOST,claude.ai,proxy
+HOST,api.anthropic.com,proxy
+HOST,console.anthropic.com,proxy
+HOST,platform.claude.com,proxy
+HOST,code.claude.com,proxy
+HOST,docs.claude.com,proxy
+HOST,support.claude.com,proxy
+HOST,statsig.anthropic.com,proxy
+HOST,sentry.anthropic.com,proxy
+HOST,mcp-proxy.anthropic.com,proxy
+HOST,downloads.claude.ai,proxy
+HOST,cdn.usefathom.com,proxy
+HOST,servd-anthropic-website.b-cdn.net,proxy
+
+# 2. Claude Code CLI 强依赖的特性开关与遥测端点（防去广告误杀 & 防出口分裂）
+HOST,cdn.growthbook.io,proxy
+HOST,api.statsig.com,proxy
+HOST,featureassets.org,proxy
+HOST-SUFFIX,statsigapi.net,proxy
+HOST-SUFFIX,featuregates.org,proxy
+HOST-SUFFIX,us5.datadoghq.com,proxy
+HOST-SUFFIX,browser-intake-us5-datadoghq.com,proxy
+
+# 3. Anthropic 全栈域名后缀覆盖（含短链、应用、沙盒、MCP 与开发域）
+HOST-SUFFIX,anthropic.com,proxy
+HOST-SUFFIX,anthropic.team,proxy
+HOST-SUFFIX,ant.dev,proxy
+HOST-SUFFIX,antspace.dev,proxy
+HOST-SUFFIX,claude.ai,proxy
+HOST-SUFFIX,claude.com,proxy
+HOST-SUFFIX,claude.app,proxy
+HOST-SUFFIX,claudeusercontent.com,proxy
+HOST-SUFFIX,claudemcpcontent.com,proxy
+HOST-SUFFIX,claudemcpclient.com,proxy
+HOST-SUFFIX,claude.site,proxy
+HOST-SUFFIX,clau.de,proxy
+HOST-SUFFIX,modelcontextprotocol.io,proxy
+
+# 4. 第三方核心依赖与风控组件（客服/人机验证/支付/反欺诈/KYC/监控/推送）
+HOST-SUFFIX,intercom.io,proxy
+HOST-SUFFIX,intercomcdn.com,proxy
+HOST-SUFFIX,hcaptcha.com,proxy
+HOST-SUFFIX,stripe.com,proxy
+HOST-SUFFIX,stripe.network,proxy
+HOST-SUFFIX,siftscience.com,proxy
+HOST-SUFFIX,withpersona.com,proxy
+HOST-SUFFIX,frompersona.com,proxy
+HOST-SUFFIX,sentry.io,proxy
+HOST,fcmtoken.googleapis.com,proxy
+
+# 5. 域名关键字兜底
+HOST-KEYWORD,anthropic,proxy
+HOST-KEYWORD,claude,proxy
+
+# 6. Anthropic 官方 ASN 与核心/云端 IP 段兜底
+IP-ASN,399358,proxy
+IP-ASN,400243,proxy
+IP-ASN,401551,proxy
+IP-CIDR,160.79.104.0/21,proxy
+IP-CIDR,216.73.216.0/22,proxy
+IP6-CIDR,2607:6bc0::/32,proxy
+# GCP 托管后端 IP 段兜底（仅匹配纯 IP 直连流量）
+IP-CIDR,34.8.0.0/16,proxy
