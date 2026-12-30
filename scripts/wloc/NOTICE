@@ -1,0 +1,7 @@
+wloc.js / wloc-settings.js 为第三方脚本，原样存放（verbatim）。
+
+原作者：Yu9191（原仓库 github.com/Yu9191/wloc，已删除）
+来源：fork github.com/nuchthemeron/wloc（main，dist/）
+许可证：AGPL-3.0，见同目录 LICENSE
+
+仅由 rewrite/wloc.conf 引用，用于改写 Apple 网络定位返回坐标；不再更新。

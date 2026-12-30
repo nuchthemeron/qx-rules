@@ -39,6 +39,16 @@ https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/proxy/nsfw.list, ta
 https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/fallback/fallback.list, tag=尾部兜底分流, update-interval=604800, enabled=true
 ```
 
+## 重写
+
+| 文件 | 用途 |
+|---|---|
+| rewrite/wloc.conf | 改写 Apple 网络定位返回的坐标（需开启 MitM）。来自 Yu9191/wloc，原仓库已删除，不再更新，所以关掉自动更新 |
+
+```
+https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/rewrite/wloc.conf, tag=wloc, update-interval=-1, opt-parser=false, enabled=true
+```
+
 ## 脚本
 
 | 文件 | 用途 |
@@ -46,6 +56,7 @@ https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/fallback/fallback.l
 | scripts/ip_check.js | 节点 IP 信息展示：国旗、城市、运营商、ASN |
 | scripts/node-speed.js | 节点测速（长按节点/策略组触发）：单线程，看一条连接能跑多快 |
 | scripts/node-speed-multi.js | 节点测速：4 线程跑满瓶颈；内容与 node-speed.js 同源，仅把 MULTI 改为 true |
+| scripts/wloc/ | 定位改写脚本 wloc.js、wloc-settings.js，由 rewrite/wloc.conf 引用；第三方脚本，原样存放，许可证见目录内 LICENSE（AGPL-3.0） |
 
 `ip_check.js` 在 [general] 中引用：
 
