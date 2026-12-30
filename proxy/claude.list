@@ -1,6 +1,6 @@
-# 用途：Claude 与 Anthropic 全套分流规则（核心域名、Claude Code CLI 遥测与特性开关、第三方风控/验证依赖、官方 ASN 与 IP 段），比上游列表覆盖更全且优先级更高
+# 用途：Claude 与 Anthropic 全套分流规则（核心域名、Claude Code CLI 遥测与特性开关、第三方风控/验证依赖、官方 ASN 与 IP 段）
 # 策略：force-policy=<自选策略>（行尾写 proxy 只是占位，实际去向以配置里的 force-policy 为准）
-# 位置：filter_remote 中排在 MagicRule 的 Anthropic 规则之前（自然也在 Advertising 之前），由上游 Anthropic 列表作兜底补充
+# 位置：filter_remote 中排在 MagicRule 的 Anthropic 规则之前（自然也在 Advertising 之前），MagicRule 的 Anthropic 列表保留作兜底补充
 # 2026-12 从本地 filter_local 迁入
 
 # 1. Claude 最高优先级核心精确域名（防远程去广告包截胡）
