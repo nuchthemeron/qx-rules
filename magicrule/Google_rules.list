@@ -1,9 +1,9 @@
 # NAME: Google
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-27 01:49:48
-# HOST: 256
-# HOST-SUFFIX: 978
+# UPDATED: 2026-12-29 23:32:31
+# HOST: 257
+# HOST-SUFFIX: 980
 # HOST-KEYWORD: 7
 # IP-CIDR: 2
 
@@ -247,6 +247,7 @@ HOST,ssl.gstatic.com,Google
 HOST,staging-controlbe.floonet.goog,Google
 HOST,staging-databe.floonet.goog,Google
 HOST,staging.databe.floonet.goog,Google
+HOST,stitch.googleapis.com,Google
 HOST,tac.googleapis.com,Google
 HOST,tools.google.com,Google
 HOST,translate.googleapis.com,Google
@@ -623,6 +624,7 @@ HOST-SUFFIX,google-analytics.com,Google
 HOST-SUFFIX,google-syndication.com,Google
 HOST-SUFFIX,google.ad,Google
 HOST-SUFFIX,google.ae,Google
+HOST-SUFFIX,google.ai,Google
 HOST-SUFFIX,google.al,Google
 HOST-SUFFIX,google.am,Google
 HOST-SUFFIX,google.as,Google
@@ -1158,6 +1160,7 @@ HOST-SUFFIX,static.doubleclick.net,Google
 HOST-SUFFIX,stats.g.doubleclick.net,Google
 HOST-SUFFIX,stcroixmosquito.com,Google
 HOST-SUFFIX,stcroixmosquitoproject.com,Google
+HOST-SUFFIX,stitch.google.com,Google
 HOST-SUFFIX,stitch.withgoogle.com,Google
 HOST-SUFFIX,studywatchbyverily.com,Google
 HOST-SUFFIX,studywatchbyverily.org,Google

@@ -1,9 +1,9 @@
 # NAME: Anthropic
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:21:07
-# HOST: 10
-# HOST-SUFFIX: 33
+# UPDATED: 2026-12-29 09:03:12
+# HOST: 9
+# HOST-SUFFIX: 32
 # HOST-KEYWORD: 3
 # IP-CIDR: 1
 # IP6-CIDR: 1
@@ -12,7 +12,6 @@
 HOST,anthropic-com.ghost.io,Anthropic
 HOST,anthropic.auth0.com,Anthropic
 HOST,anthropic.com.cdn.cloudflare.net,Anthropic
-HOST,browser-intake-us5-datadoghq.com,Anthropic
 HOST,cdn.growthbook.io,Anthropic
 HOST,cdn.usefathom.com,Anthropic
 HOST,http-intake.logs.us5.datadoghq.com,Anthropic
@@ -49,7 +48,6 @@ HOST-SUFFIX,modelcontextprotocol.io,Anthropic
 HOST-SUFFIX,modelcontextprotocol.net,Anthropic
 HOST-SUFFIX,modelcontextprotocol.org,Anthropic
 HOST-SUFFIX,muthos.com,Anthropic
-HOST-SUFFIX,sentry.io,Anthropic
 HOST-SUFFIX,sillylittleguy.org,Anthropic
 HOST-SUFFIX,statsigapi.net,Anthropic
 HOST-KEYWORD,datadog,Anthropic

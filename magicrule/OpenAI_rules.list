@@ -1,9 +1,9 @@
 # NAME: OpenAI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-23 22:02:01
+# UPDATED: 2026-12-28 11:54:43
 # HOST: 24
-# HOST-SUFFIX: 27
+# HOST-SUFFIX: 23
 # HOST-KEYWORD: 4
 # IP-CIDR: 3
 # IP6-CIDR: 1
@@ -34,15 +34,11 @@ HOST,rum.browser-intake-datadoghq.com,OpenAI
 HOST,setup.workos.com,OpenAI
 HOST,workos.imgix.net,OpenAI
 HOST-SUFFIX,ai.com,OpenAI
-HOST-SUFFIX,api.statsig.com,OpenAI
 HOST-SUFFIX,chat.com,OpenAI
 HOST-SUFFIX,chatgpt.com,OpenAI
 HOST-SUFFIX,chatgpt.livekit.cloud,OpenAI
 HOST-SUFFIX,chatgpt.site,OpenAI
-HOST-SUFFIX,client-api.arkoselabs.com,OpenAI
 HOST-SUFFIX,crixet.com,OpenAI
-HOST-SUFFIX,events.statsigapi.net,OpenAI
-HOST-SUFFIX,featuregates.org,OpenAI
 HOST-SUFFIX,host.livekit.cloud,OpenAI
 HOST-SUFFIX,intercom.io,OpenAI
 HOST-SUFFIX,intercomcdn.com,OpenAI
