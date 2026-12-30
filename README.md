@@ -42,9 +42,18 @@ https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/fallback/fallback.l
 | 文件 | 用途 |
 |---|---|
 | scripts/ip_check.js | 节点 IP 信息展示：国旗、城市、运营商、ASN |
+| scripts/node-speed.js | 节点测速（长按节点/策略组触发）：单线程，看一条连接能跑多快 |
+| scripts/node-speed-multi.js | 节点测速：4 线程跑满瓶颈；内容与 node-speed.js 同源，仅把 MULTI 改为 true |
 
-在 [general] 中引用：
+`ip_check.js` 在 [general] 中引用：
 
 ```
 geo_location_checker = http://ipwho.is, https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/scripts/ip_check.js?v=3
+```
+
+两个测速脚本是 event-interaction 脚本，长按节点或策略组触发，请求指定走该节点、不受分流规则影响。参数写在脚本地址 `#` 后、`&` 连接：`color=0..3`（默认 0，只标异常）、`up=0`（不测上传）、`th=4`（线程数 2–8）。约定走 speed.cloudflare.com，耗时约 16–17s（QX 交互脚本超时约 18–22s）。
+
+```
+https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/scripts/node-speed.js
+https://raw.githubusercontent.com/nuchthemeron/qx-rules/main/scripts/node-speed-multi.js
 ```
