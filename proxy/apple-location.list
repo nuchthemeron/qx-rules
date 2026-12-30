@@ -1,6 +1,6 @@
 # 用途：网络定位相关请求，单独选出口
 # 策略：force-policy=<自选策略>
-# 位置：filter_remote 第一条，排在 Alibaba 和 Apple 规则之前，否则会先被它们命中
+# 位置：filter_remote 中排在 MagicRule 的 Alibaba 规则之前（自然也在 Apple、China 之前），否则会先被它们命中
 # 每行带第四段 via-interface=%TUN%，指定出站接口
 
 # Apple 网络定位（Wi-Fi、基站）
