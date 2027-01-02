@@ -1,9 +1,9 @@
 # NAME: Google
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-29 23:32:31
+# UPDATED: 2026-12-31 05:57:26
 # HOST: 257
-# HOST-SUFFIX: 980
+# HOST-SUFFIX: 982
 # HOST-KEYWORD: 7
 # IP-CIDR: 2
 
@@ -282,6 +282,7 @@ HOST-SUFFIX,admob.com,Google
 HOST-SUFFIX,ads.gmodules.com,Google
 HOST-SUFFIX,ads.google.cn,Google
 HOST-SUFFIX,ads.google.com,Google
+HOST-SUFFIX,adsbygoogle.com,Google
 HOST-SUFFIX,adscaspion.appspot.com,Google
 HOST-SUFFIX,adsense.com,Google
 HOST-SUFFIX,adsense.google.cn,Google
@@ -852,6 +853,7 @@ HOST-SUFFIX,googlefiber.com,Google
 HOST-SUFFIX,googlefiber.net,Google
 HOST-SUFFIX,googlefinland.com,Google
 HOST-SUFFIX,googleflights-cn.net,Google
+HOST-SUFFIX,googlegroups.com,Google
 HOST-SUFFIX,googlemail.com,Google
 HOST-SUFFIX,googlemaps.com,Google
 HOST-SUFFIX,googlemashups.com,Google

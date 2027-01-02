@@ -1,9 +1,9 @@
 # NAME: ByteDance
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-24 07:03:05
+# UPDATED: 2027-01-01 00:41:08
 # HOST: 29
-# HOST-SUFFIX: 1039
+# HOST-SUFFIX: 1040
 # IP-CIDR: 1
 
 HOST,ads3-normal-hl.zijieapi.com,ByteDance
@@ -328,6 +328,7 @@ HOST-SUFFIX,dou.top,ByteDance
 HOST-SUFFIX,doubao-dev.com,ByteDance
 HOST-SUFFIX,doubao.cn,ByteDance
 HOST-SUFFIX,doubao.com,ByteDance
+HOST-SUFFIX,doubao.link,ByteDance
 HOST-SUFFIX,doubaoapps.com,ByteDance
 HOST-SUFFIX,doubaocdn.com,ByteDance
 HOST-SUFFIX,doubo03.com,ByteDance
